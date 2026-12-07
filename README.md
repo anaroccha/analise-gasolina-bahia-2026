@@ -22,9 +22,9 @@ Como o preço da gasolina evoluiu na Bahia em comparação com o Brasil, e quant
 - Na Bahia, bandeira branca não garantiu preço menor que as grandes bandeiras.
 
 ## Gráficos
-![Bahia vs Brasil](gráfico1_evolução.png)
-![Alta por região](gráfico4_regiões.png)
-![Cidades da Bahia](gráfico3_cidades.png)
+![Bahia vs Brasil](grafico1_evolucao.png)
+![Alta por região](grafico4_regioes.png)
+![Cidades da Bahia](grafico3_cidades.png)
 
 ## Limitações
 - Cada posto aparece em várias coletas, e algumas cidades têm amostra pequena.
